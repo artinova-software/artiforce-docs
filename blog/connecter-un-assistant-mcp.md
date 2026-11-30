@@ -20,3 +20,5 @@ Autorisez un assistant compatible MCP à consulter ou préparer des opérations 
 Un assistant compatible MCP peut accéder aux fonctions autorisées de votre espace, par exemple retrouver un client ou un article, consulter le stock, préparer un devis et retrouver un rendez-vous ou une tâche. Son périmètre dépend des droits accordés lors de la connexion. Le propriétaire peut consulter les actions récentes de l’assistant et révoquer l’accès.
 
 La connexion demande une autorisation OAuth ou une clé dédiée à l’assistant, selon le client utilisé. Les clés [de l’API de planification](/api/authentification) servent à leurs propres intégrations.
+
+Le [guide de connexion d’un assistant](/guide/assistant-ia) donne l’adresse à copier et un premier exemple à essayer.

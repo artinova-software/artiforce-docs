@@ -109,6 +109,9 @@ export default function Home() {
                 <Link className="home-text-link" to="/api">
                   Consulter l’API <span aria-hidden="true">↗</span>
                 </Link>
+                <Link className="home-text-link" to="/guide/assistant-ia">
+                  Connecter mon assistant IA <span aria-hidden="true">↗</span>
+                </Link>
               </div>
             </header>
           </div>
