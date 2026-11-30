@@ -60,7 +60,7 @@ const config: Config = {
           blogDescription: "Nouveautés, améliorations et corrections du logiciel Artiforce, anciennement Artinova.",
           blogSidebarTitle: "Les publications",
           blogSidebarCount: "ALL",
-          postsPerPage: 8,
+          postsPerPage: 10,
           showReadingTime: false,
           feedOptions: { type: ["rss", "atom"], limit: false, copyright: "Artiforce" },
           processBlogPosts: async ({ blogPosts }) => blogPosts.sort((a, b) => {

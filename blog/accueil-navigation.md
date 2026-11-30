@@ -38,4 +38,4 @@ Les réglages, déjà classés par catégories et consultables par recherche dep
 
 *Les réglages par catégories, avec leur recherche. L'Agenda y figure comme bientôt disponible. Capture de la version 3.9.3, données fictives.*
 
-**Précision sur les dates.** L'Agenda visible dans la navigation n'est pas encore disponible : il est indiqué comme bientôt disponible.
+**Précision sur les dates.** L’Agenda visible sur cette capture était annoncé pour plus tard. Consultez [la note d’ouverture d’ArtiPlanner](/nouveautes/agenda-artiplanner-et-reservation).
