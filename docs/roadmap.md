@@ -1,43 +1,46 @@
 ---
 slug: /roadmap
 title: "Les prochaines évolutions"
-description: "Consultez les priorités Artiforce : planning, intégrations calendrier, devis, factures et reprise de données, sans engagement de date de disponibilité."
+description: "Suivez les fonctionnalités livrées et les priorités d’Artiforce pour les artisans du bâtiment : inscription, SMS, interventions et suivi de chantier."
 ---
 
-Dernière mise à jour : **26 octobre 2026**.
+Dernière mise à jour le **30 novembre 2026**.
 
-Cette page présente nos priorités. Leur ordre peut évoluer avec les retours des utilisateurs et les vérifications nécessaires. Elle ne constitue pas un engagement de date. Les fonctionnalités documentées peuvent demander une configuration ou une activation propre à votre entreprise.
+## Déjà disponible
 
-## En cours
+| Évolution | Ce que vous pouvez faire |
+| --- | --- |
+| **Agenda et réservation en ligne** | Planifier l’équipe, gérer les demandes de changement de créneau et connecter vos calendriers selon votre configuration. [Découvrir ArtiPlanner](/nouveautes/agenda-artiplanner-et-reservation) |
+| **Assistant IA** | Retrouver une information ou préparer un brouillon dans Artiforce depuis un assistant compatible. [Connecter un assistant](/guide/assistant-ia) |
+| **Interventions et entretien** | Retrouver vos rendez-vous, photos et échanges sur une fiche, et préparer vos comptes rendus et attestations selon le type d’intervention configuré. [Voir les évolutions terrain](/nouveautes/interventions-suivi-et-entretien) |
+| **Reprise de données** | Suivre les étapes d’import depuis **Vos premiers pas**, reprendre un historique et vérifier les rapprochements proposés à partir de vos relevés. [Voir les imports disponibles](/nouveautes/reprise-donnees-et-rapprochement) |
+| **Marchés publics** | Importer un bordereau, suivre l’avancement et les montants admis, puis préparer les pièces à déposer sur Chorus Pro. [Voir le parcours marchés publics](/nouveautes/marches-publics-bordereaux-et-decomptes) |
+| **Personnalisation des devis** | Reprendre les couleurs du logo sur vos documents et proposer un devis qui présente les quantités. [Voir les évolutions des devis](/nouveautes/artiforce-fr-devis-et-connexion) |
+| **Suivi des clients** | Retrouver un client par e-mail ou téléphone, organiser les tâches et régler les relances. [Découvrir les tâches et relances](/nouveautes/taches-relances-et-suivi-client) |
+| **Signature et paiement** | Envoyer un devis à la signature Docage ou proposer un règlement en ligne selon les services configurés dans votre espace. [Voir la signature](/nouveautes/signature-docage-et-gmail) · [Voir le paiement](/guide/encaisser-en-ligne) |
 
-### Planning et intégrations calendrier
+## En cours et prochaines priorités
 
-Accompagner le déploiement de l’agenda d’équipe, de la réservation en ligne et des connexions calendrier. La [documentation des intégrations](/api) permet de préparer et maintenir vos connexions : clés API, webhooks, flux ICS et formulaire intégrable.
+### Élargir les usages des SMS
 
-### Un parcours administratif plus fluide
+Poursuivre le travail sur les SMS pour faciliter les échanges autour des rendez-vous et le suivi des envois. Les relances déjà disponibles utilisent les canaux activés dans votre espace. [Consulter les nouveautés sur les relances](/nouveautes/taches-relances-et-suivi-client)
 
-Poursuivre la simplification des devis, factures, relances et transmissions au cabinet. Les améliorations déjà publiées restent consultables dans les [nouveautés](/nouveautes).
+### Ouvrir l’inscription en autonomie
 
-## À venir
-
-### Faciliter la reprise des données
-
-Rendre les imports et la vérification des historiques plus simples, en conservant la maîtrise des documents repris et des rapprochements.
-
-### Mieux relier le terrain et le bureau
-
-Améliorer le suivi des interventions et la lecture des informations utiles, notamment sur téléphone. Étendre progressivement les échanges entre planning, chantier et documents.
+Préparer un parcours pour créer son espace, l’essayer puis choisir son abonnement depuis Artiforce. Le parcours d’import des premières données est déjà accessible dans **Vos premiers pas**, selon les fonctions activées dans l’espace.
 
 ## À l’étude
 
-### Une aide au chiffrage
+### Recevoir les demandes et les réponses des clients
 
-Explorer la préparation de devis à partir de vos références et travaux précédents, avec relecture et validation avant émission.
+Étudier la connexion à Outlook et Microsoft 365 pour retrouver les échanges utiles au suivi commercial. Examiner aussi le parcours qui permettrait de recevoir dans Artiforce une demande de devis déposée sur le site d’un artisan. La réservation de rendez-vous dispose déjà de son [formulaire intégrable](/api/reservation).
 
-### Une meilleure lecture de la rentabilité
+### Préparer les rapports sur le terrain
 
-Explorer des vues qui rapprochent fournitures, travail réalisé et encaissements, sans ajouter de complexité inutile.
+Étudier la saisie d’un rapport hors réseau, l’organisation des photos dans le PDF et des comptes rendus adaptés à certaines interventions. Les brouillons hors ligne sont déjà disponibles pour [les clients, devis et factures](/nouveautes/mode-hors-ligne).
 
-## Suivre ce qui change
+### Mieux suivre les coûts et les règlements
 
-Les objectifs de cette page ne sont pas des annonces de disponibilité. Retrouvez les changements publiés dans le [journal des nouveautés](/nouveautes) ou abonnez-vous à son [flux RSS](https://docs.artiforce.fr/nouveautes/rss.xml).
+Explorer le rapprochement des achats et du temps passé avec les chantiers, ainsi qu’un suivi plus précis des factures réglées en plusieurs échéances. L’[import et la validation des coûts fournisseurs](/nouveautes/reprise-donnees-et-rapprochement) constituent une première étape pour exploiter les coûts disponibles.
+
+Les priorités peuvent évoluer avec les retours des utilisateurs et les vérifications nécessaires. Retrouvez les dates confirmées dans le [journal des nouveautés](/nouveautes) ou abonnez-vous à son [flux RSS](https://docs.artiforce.fr/nouveautes/rss.xml).

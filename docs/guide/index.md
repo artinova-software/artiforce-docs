@@ -19,6 +19,7 @@ Ce guide vous aide à utiliser le logiciel et à comprendre ses limites. Pour co
 
 | Votre besoin | Guide |
 | --- | --- |
+| Consulter Artiforce ou préparer un devis depuis un assistant IA | [Connecter un assistant IA](assistant-ia.md) |
 | Comprendre les possibilités du logiciel | [Le produit](produit.md) |
 | Aller du client au règlement | [Le parcours de travail](parcours.md) |
 | Comprendre les statuts | [Devis, factures et paiements](factures-et-statuts.md) |

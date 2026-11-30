@@ -10,6 +10,7 @@ Connectez votre logiciel à la planification Artiforce, recevez les changements 
 
 | Besoin | Accès | Documentation |
 | --- | --- | --- |
+| Utiliser Artiforce depuis un assistant IA | Connexion OAuth ou clé agent dédiée | [Assistant IA et MCP](/guide/assistant-ia) |
 | Lire ou modifier les rendez-vous depuis votre serveur | Clé API au nom d’un membre | [Authentification](authentification.md), [planification](planification.md) |
 | Recevoir les changements | Endpoint HTTPS et signature | [Webhooks](webhooks.md) |
 | Consulter l’agenda dans un autre calendrier | Adresse ICS secrète | [Calendriers](calendriers.md) |
