@@ -319,10 +319,13 @@ input {
   background: var(--docs-canvas);
 }
 .home-hero {
+  --home-brand-blue: #0146dc;
+  --home-accent: var(--home-brand-blue);
   background: linear-gradient(135deg, #f1f3ff 0%, #fafbff 55%, #edf8f6 100%);
   border-bottom: 1px solid var(--docs-border);
 }
 [data-theme="dark"] .home-hero {
+  --home-accent: #8aafff;
   background: linear-gradient(135deg, #20243b, #1b1c23 65%, #1b2b2a);
 }
 .home-shell {
@@ -340,7 +343,7 @@ input {
   margin: 0 0 var(--docs-space-4);
 }
 .home-header h1 {
-  color: var(--docs-text);
+  color: var(--home-accent);
   font-size: 2.5rem;
   line-height: 1.2;
   letter-spacing: -0.04em;
@@ -359,6 +362,14 @@ input {
   align-items: center;
   flex-wrap: wrap;
   gap: var(--docs-space-6);
+}
+.home-actions .button--primary {
+  background-color: var(--home-brand-blue);
+  border-color: var(--home-accent);
+  color: #fff;
+}
+.home-actions .button--primary:hover {
+  background-color: #0039b5;
 }
 .home-text-link {
   color: var(--docs-text);
