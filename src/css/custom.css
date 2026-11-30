@@ -570,3 +570,12 @@ input {
     border-color: CanvasText;
   }
 }
+.changelog-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--docs-space-2) var(--docs-space-4);
+}
+
+.changelog-links a {
+  text-decoration: underline;
+}
