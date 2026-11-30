@@ -19,6 +19,8 @@ Préparez vos rappels, suivez les messages envoyés et retrouvez les tâches ouv
 
 Créez une tâche pour un appel, un e-mail, un SMS ou une action à effectuer. Vous retrouvez les tâches du jour sur l’accueil et les tâches ouvertes depuis la fiche client. La recherche client accepte aussi l’e-mail ou le téléphone d’un contact. La fiche regroupe l’identité, l’historique et les éléments financiers.
 
+Dans **À traiter**, vous pouvez déplacer une action au jour où vous prévoyez de vous en occuper. La vue **Prospects** permet de retrouver les opportunités à partir des devis et de leurs statuts. Les notifications du navigateur demandent une autorisation sur l’appareil utilisé.
+
 ## Régler les relances et consulter leur historique
 
 Consultez les vues **À suivre** et **Historique**, prévisualisez le message sur un document réel et adaptez le texte d’une relance manuelle avant envoi. Vous pouvez exclure certains clients et régler les relances automatiques selon le type de document. L’envoi de SMS dépend de l’activation du canal et des réglages de l’entreprise.

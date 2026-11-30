@@ -26,3 +26,9 @@ Après un règlement, la fiche peut proposer une copie qui présente les encaiss
 ## Retrouver vos réglages et vos fichiers
 
 Les écrans ont été réorganisés pour rapprocher les actions du document ou du dossier concerné. **Mon compte** rassemble les connexions personnelles et **Réglages** donne accès au suivi du stockage de l’espace. Vérifiez les pièces sélectionnées avant d’utiliser les outils de nettoyage.
+
+L’écran des statistiques présente l’évolution du chiffre d’affaires et la répartition des sommes à encaisser. La liste de l’équipe affiche les rôles et les droits pour faciliter leur vérification.
+
+## Préparer la facturation électronique
+
+Le parcours de configuration regroupe les questions sur la situation de l’entreprise et les étapes de connexion pour l’émission et la réception. Vérifiez dans l’écran de suivi quels échanges sont actifs pour votre entreprise. Le [guide de la facturation électronique](/guide/facturation-electronique) explique les étapes de vérification.
