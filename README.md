@@ -49,6 +49,6 @@ Le contrôle `pnpm check:build` vérifie les métadonnées, les images, les URL 
 
 ## Déploiement Vercel
 
-Le projet `artiforce-docs` utilise le preset Docusaurus, Node.js 24, la racine du dépôt et le dossier de sortie `build/`. La configuration versionnée est dans `vercel.json`. Les publications de `main` alimentent la production via l’intégration Git de Vercel. Le site statique ne nécessite aucune variable secrète.
+Le projet `artiforce-docs` utilise le preset Docusaurus, Node.js 24, la racine du dépôt et le dossier de sortie `build/`. La configuration versionnée est dans `vercel.json`. GitHub Actions transmet à Vercel le commit publié sur `main` avec le secret `VERCEL_TOKEN` de l’environnement GitHub `production`. Vercel exécute `pnpm check`, `pnpm build` et `pnpm check:build` avant la mise en ligne. Le statut de publication se consulte sur Vercel. Le site statique ne nécessite aucune variable secrète.
 
 Les domaines `docs.artiforce.fr` et `changelog.artiforce.fr` sont rattachés au même projet, sans redirection entre domaines. La première adresse est l’adresse canonique des pages et des flux. Utiliser les valeurs DNS retournées par Vercel pour ce projet ; laisser les enregistrements en DNS uniquement si le fournisseur est Cloudflare.

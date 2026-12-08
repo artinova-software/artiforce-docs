@@ -1,0 +1,44 @@
+name: Deploy to Vercel
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vercel-production
+  cancel-in-progress: true
+
+jobs:
+  production:
+    name: Transmettre le déploiement à Vercel
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    environment: production
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Installer le CLI Vercel
+        run: npm install --global --no-audit --no-fund vercel@68.6.0
+
+      - name: Transmettre le commit à Vercel
+        shell: bash
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          : "${VERCEL_TOKEN:?Configurer le secret VERCEL_TOKEN}"
+
+          # L'archive conserve le contenu exact de main et utilise le jeton du déploiement.
+          source_dir="$(mktemp -d "$RUNNER_TEMP/vercel-source.XXXXXX")"
+          git archive "$GITHUB_SHA" | tar -xf - -C "$source_dir"
+          cd "$source_dir"
+
+          vercel deploy --prod --no-wait --yes \
+            --scope dev-1643s-projects --project artiforce-docs \
+            --meta "ciCommitSha=$GITHUB_SHA" \
+            --meta "ciRunId=$GITHUB_RUN_ID"
